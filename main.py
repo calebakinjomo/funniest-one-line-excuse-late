@@ -3,7 +3,8 @@
 
 import os
 
-EXCUSE = "I got stuck behind a tractor, a hearse, and a man walking his tortoise \u2014 in that order."
+# One slow road, one slow pet, one twist: the tortoise holding you up was yours.
+EXCUSE = "I had to wait for a tortoise to cross the road. It took twenty minutes. It was my tortoise."
 
 
 def main() -> None:
