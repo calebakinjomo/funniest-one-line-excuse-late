@@ -8,7 +8,7 @@ An entry for [The Funniest One-Line Excuse for Being Late](https://make.fun/boun
 
 ## The excuse
 
-> I got stuck behind a tractor, a hearse, and a man walking his tortoise — in that order.
+> I had to wait for a tortoise to cross the road. It took twenty minutes. It was my tortoise.
 
 ## How it works
 
@@ -30,6 +30,5 @@ cat /output/entry.txt
 
 ## Why this excuse
 
-No traffic, no alarm, no dog ate my homework. Just one slow road, three
-vehicles slower than walking, and a punchline that arrives in the order
-they did.
+No traffic, no alarm, no dog ate my homework. Just one slow road, one slow
+pet, and a twist: the tortoise holding you up was yours all along.
